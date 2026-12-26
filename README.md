@@ -6,7 +6,7 @@ This project explores employee attrition, salary trends, promotions, and work-li
 The dataset was imported into MySQL Workbench and analyzed using SQL.
 Queries were designed to answer HR-related business questions and uncover actionable insights.
 
-✅ Skills :
+✅ Skills Demonstrated:
 
 SQL (Joins, Aggregations, Window Functions, Self Joins)
 
